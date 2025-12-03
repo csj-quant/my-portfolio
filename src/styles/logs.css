@@ -1,0 +1,105 @@
+.logs-container {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+  padding: 20px;
+}
+
+.logs-sidebar {
+  border-right: 1px solid var(--card-border);
+}
+
+.logs-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.tag-title {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.tag-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tag-item-sidebar {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+}
+
+.tag-item-sidebar.active {
+  background: var(--primary);
+  color: white;
+}
+
+.logs-content {
+  padding: 10px 20px;
+}
+
+/* NEW LOG BOX (admin only) */
+.new-log-box {
+  margin-bottom: 25px;
+}
+
+.new-log-box textarea,
+.new-log-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  border: 1px solid var(--card-border);
+}
+
+.new-log-box button {
+  padding: 10px 18px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* LOG CARD */
+.log-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.log-username {
+  font-weight: bold;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* COMMENTS */
+.comments-section {
+  margin-top: 10px;
+}
+
+.comment-input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  margin-top: 8px;
+  border: 1px solid var(--card-border);
+}

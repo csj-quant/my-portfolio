@@ -1,0 +1,50 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+}
+
+.nav-left a {
+  margin-right: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-btn {
+  padding: 6px 14px;
+  background: var(--primary);
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.logout {
+  background: #e63946;
+}
+
+.nav-username {
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-right: 25px;
+  text-decoration: none;
+}
+
+.nav-logo:hover {
+  opacity: 0.8;
+}

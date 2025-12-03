@@ -1,0 +1,86 @@
+/* LAYOUT ELEMENTS */
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: var(--nav-bg);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--nav-border);
+  padding: 12px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-left .logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--nav-text);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: var(--nav-text);
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--text);
+  border-top: 1px solid var(--nav-border);
+  margin-top: 40px;
+}
+
+/* LANDING PAGE */
+.landing-page {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.landing-title {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.landing-sub {
+  font-size: 18px;
+  margin: 10px auto 30px;
+  color: var(--text);
+}
+
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hero-btn {
+  padding: 12px 22px;
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.hero-btn:hover {
+  opacity: 0.85;
+}

@@ -1,0 +1,139 @@
+/* MAIN CONTAINER */
+.landing-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  min-height: 90vh;
+  gap: 40px;
+}
+
+/* LEFT SIDE */
+.landing-left {
+  max-width: 550px;
+}
+
+.hello {
+  font-size: 26px;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+.wave {
+  animation: wave 1.7s infinite;
+  display: inline-block;
+  transform-origin: 70% 70%;
+}
+
+/* WAVE ANIMATION */
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  20% { transform: rotate(20deg); }
+  40% { transform: rotate(-10deg); }
+  60% { transform: rotate(20deg); }
+  80% { transform: rotate(-10deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.landing-title {
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.landing-title span {
+  color: var(--primary);
+}
+
+.landing-subtitle {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--text-light);
+}
+
+.landing-description {
+  font-size: 18px;
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.landing-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.landing-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 2px solid var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+  color: var(--primary);
+}
+
+.landing-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.landing-btn.primary {
+  background: var(--primary);
+  color: white;
+}
+
+.landing-btn.primary:hover {
+  opacity: 0.85;
+}
+
+/* RIGHT SIDE — IMAGE */
+.landing-right {
+  position: relative;
+}
+
+.photo-wrapper {
+  width: 360px;
+  height: 360px;
+  position: relative;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0px 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* FLOATING ICONS */
+.float-icon {
+  position: absolute;
+  padding: 10px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.15);
+  font-size: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* INDIVIDUAL ICON POSITIONS */
+.icon-1 { top: -15px; left: -15px; }
+.icon-2 { top: 50px; right: -20px; animation-delay: 0.3s; }
+.icon-3 { bottom: -20px; left: 30px; animation-delay: 0.6s; }
+.icon-4 { bottom: 60px; right: -25px; animation-delay: 1s; }
+
+/* FLOATING ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+/* TOP SPACING FOR SECTIONHEADER */
+.landing-sectionheader {
+  width: 100%;
+  margin-top: 80px;
+}

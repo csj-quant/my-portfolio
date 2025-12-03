@@ -1,0 +1,14 @@
+/* Toggle Button */
+.theme-toggle {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 15px;
+  color: var(--nav-text);
+  transition: 0.2s;
+}
+
+.theme-toggle:hover {
+  opacity: 0.7;
+}

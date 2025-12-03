@@ -1,0 +1,24 @@
+.calendar-box-full {
+  margin-bottom: 20px;
+}
+
+.calendar-box-full select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.calendar-grid-full {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.calendar-day-full {
+  padding: 10px;
+  text-align: center;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  cursor: pointer;
+}

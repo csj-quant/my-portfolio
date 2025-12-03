@@ -1,0 +1,66 @@
+.journey-wrapper {
+  padding: 20px;
+  width: 100%;
+}
+
+.timeline-bar {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0 50px;
+  position: relative;
+}
+
+.timeline-bar::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--card-border);
+}
+
+.timeline-dot {
+  width: 18px;
+  height: 18px;
+  background: var(--card-border);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.25s;
+  position: relative;
+  z-index: 2;
+}
+
+.timeline-dot:hover {
+  background: var(--primary);
+  transform: scale(1.2);
+}
+
+.active-dot {
+  background: var(--primary);
+  transform: scale(1.4);
+}
+
+.timeline-content {
+  background: var(--card-bg);
+  padding: 20px 25px;
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  animation: fadeIn 0.3s ease;
+}
+
+.timeline-content .period {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.journey-img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 12px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
