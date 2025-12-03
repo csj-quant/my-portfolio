@@ -132,3 +132,73 @@
   background: var(--primary);
   color: white;
 }
+/* =============================== */
+/* FLOATING THEME TOGGLE BUTTON    */
+/* =============================== */
+
+.theme-toggle-floating {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  font-size: 22px;
+  padding: 12px;
+  background: var(--card-bg);
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  z-index: 2000;
+  transition: 0.2s ease;
+}
+
+.theme-toggle-floating:hover {
+  transform: scale(1.08);
+  background: var(--card-hover);
+}
+/* ================================================ */
+/* FLOATING DARK/LIGHT TOGGLE WITH ANIMATION        */
+/* ================================================ */
+
+.theme-toggle-floating {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  width: 48px;
+  height: 48px;
+
+  background: var(--surface);
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 2000;
+
+  transition: background 0.3s ease, transform 0.15s ease;
+}
+
+.theme-toggle-floating:hover {
+  transform: scale(1.08);
+}
+
+/* icon fade + rotate */
+.theme-toggle-floating .icon {
+  position: absolute;
+  transition: opacity 0.25s ease, transform 0.4s ease;
+}
+
+.theme-toggle-floating .sun {
+  color: #f4c542;
+}
+
+.theme-toggle-floating .moon {
+  color: #60a5fa;
+}
+
+.theme-toggle-floating .hidden {
+  opacity: 0;
+  transform: rotate(180deg) scale(0.5);
+}

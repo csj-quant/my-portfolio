@@ -1,3 +1,7 @@
+/* ============================================= */
+/* LOGS PAGE LAYOUT (DESKTOP)                    */
+/* ============================================= */
+
 .logs-container {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -7,16 +11,20 @@
 
 .logs-sidebar {
   border-right: 1px solid var(--card-border);
+  padding-right: 18px;
 }
 
 .logs-title {
   font-size: 24px;
+  font-weight: 700;
   margin-bottom: 20px;
 }
 
+/* Sidebar Tag Section */
 .tag-title {
   margin-top: 20px;
   margin-bottom: 8px;
+  font-weight: 600;
 }
 
 .tag-list {
@@ -31,6 +39,11 @@
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tag-item-sidebar:hover {
+  background: var(--card-hover);
 }
 
 .tag-item-sidebar.active {
@@ -38,11 +51,15 @@
   color: white;
 }
 
+/* Content */
 .logs-content {
   padding: 10px 20px;
 }
 
-/* NEW LOG BOX (admin only) */
+/* ============================================= */
+/* ADMIN — Add New Log Box                       */
+/* ============================================= */
+
 .new-log-box {
   margin-bottom: 25px;
 }
@@ -54,6 +71,7 @@
   border-radius: 6px;
   margin-bottom: 8px;
   border: 1px solid var(--card-border);
+  background: var(--card-bg);
 }
 
 .new-log-box button {
@@ -63,37 +81,60 @@
   border: none;
   border-radius: 6px;
   cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
 }
 
-/* LOG CARD */
+.new-log-box button:hover {
+  opacity: 0.9;
+}
+
+/* ============================================= */
+/* LOG CARD                                      */
+/* ============================================= */
+
 .log-card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   padding: 15px;
   border-radius: 12px;
   margin-bottom: 20px;
+  transition: 0.2s ease;
+}
+
+.log-card:hover {
+  transform: translateY(-2px);
 }
 
 .log-header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   margin-bottom: 10px;
 }
 
 .log-username {
   font-weight: bold;
+  font-size: 16px;
+  color: var(--primary);
 }
 
+/* Like Button */
 .like-btn {
   background: none;
   border: none;
   cursor: pointer;
-  font-size: 18px;
+  font-size: 19px;
+  transition: 0.15s;
 }
 
-/* COMMENTS */
+.like-btn:hover {
+  transform: scale(1.15);
+}
+
+/* Comments */
 .comments-section {
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 .comment-input {
@@ -102,4 +143,64 @@
   border-radius: 6px;
   margin-top: 8px;
   border: 1px solid var(--card-border);
+  background: var(--card-bg);
+}
+
+/* ============================================= */
+/* MOBILE & TABLET RESPONSIVENESS                */
+/* ============================================= */
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .logs-container {
+    grid-template-columns: 220px 1fr;
+  }
+}
+
+/* Mobile — collapse into 1 column */
+@media (max-width: 900px) {
+  .logs-container {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .logs-sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+    padding-right: 0;
+  }
+
+  .logs-content {
+    padding: 0;
+  }
+
+  .log-card {
+    width: 100%;
+    margin-bottom: 18px;
+  }
+
+  /* Calendar becomes more compact */
+  .calendar-grid-full {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* Small mobile */
+@media (max-width: 500px) {
+  .calendar-grid-full {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .new-log-box textarea,
+  .new-log-box input {
+    font-size: 14px;
+  }
+
+  .log-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
 }

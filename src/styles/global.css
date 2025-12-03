@@ -63,3 +63,56 @@ p, li {
   font-size: 16px;
   line-height: 1.6;
 }
+/* ================================== */
+/* GLOBAL RESPONSIVENESS BREAKPOINTS */
+/* ================================== */
+
+:root {
+  --mobile: 500px;
+  --tablet: 850px;
+  --laptop: 1100px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Section padding */
+.section {
+  padding: 60px 40px;
+}
+
+@media (max-width: 850px) {
+  .section {
+    padding: 45px 28px;
+  }
+}
+
+@media (max-width: 500px) {
+  .section {
+    padding: 32px 18px;
+  }
+}
+h1 { font-size: 42px; }
+h2 { font-size: 32px; }
+h3 { font-size: 26px; }
+
+@media (max-width: 850px) {
+  h1 { font-size: 34px; }
+  h2 { font-size: 28px; }
+  h3 { font-size: 22px; }
+}
+
+@media (max-width: 500px) {
+  h1 { font-size: 28px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 20px; }
+}
+/* Tablet spacing */
+@media (max-width: 1100px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

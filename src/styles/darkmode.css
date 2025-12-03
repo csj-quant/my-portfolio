@@ -1,14 +1,40 @@
-/* Toggle Button */
-.theme-toggle {
-  border: none;
-  background: transparent;
-  font-size: 20px;
-  cursor: pointer;
-  margin-left: 15px;
-  color: var(--nav-text);
-  transition: 0.2s;
+/* ============================= */
+/* LIGHT MODE (default)          */
+/* ============================= */
+
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+
+  /* unified surface color for navbar + footer + cards */
+  --surface: #f5f5f5;
+
+  --card-hover: #ededed;
+  --card-border: #e2e2e2;
+
+  --primary: #3b82f6; /* blue */
 }
 
-.theme-toggle:hover {
-  opacity: 0.7;
+/* Global background */
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* ============================= */
+/* DARK MODE                     */
+/* ============================= */
+
+body.dark {
+  --bg: #0e0e0e;
+  --text: #f2f2f2;
+
+  /* unified surface color for navbar + footer + cards */
+  --surface: #1a1a1a;
+
+  --card-hover: #242424;
+  --card-border: #333333;
+
+  --primary: #60a5fa; /* lighter blue */
 }

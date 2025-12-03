@@ -137,3 +137,78 @@
   width: 100%;
   margin-top: 80px;
 }
+/* ========================= */
+/* MOBILE RESPONSIVE DESIGN  */
+/* ========================= */
+
+@media (max-width: 900px) {
+  .landing-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .landing-left {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .landing-title {
+    font-size: 40px;
+  }
+
+  .landing-subtitle {
+    font-size: 20px;
+  }
+
+  .landing-description {
+    font-size: 16px;
+  }
+
+  .landing-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .landing-right {
+    margin-top: 40px;
+  }
+
+  .photo-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+
+  .float-icon {
+    transform: scale(0.8);
+  }
+
+  .icon-1 { top: -10px; left: -10px; }
+  .icon-2 { top: 40px; right: -10px; }
+  .icon-3 { bottom: -10px; left: 20px; }
+  .icon-4 { bottom: 40px; right: -15px; }
+}
+
+@media (max-width: 500px) {
+  .landing-title {
+    font-size: 32px;
+  }
+
+  .landing-subtitle {
+    font-size: 18px;
+  }
+
+  .landing-description {
+    font-size: 14px;
+  }
+
+  .photo-wrapper {
+    width: 220px;
+    height: 220px;
+  }
+
+  .float-icon {
+    display: none; /* hide floating icons on small screens */
+  }
+}
